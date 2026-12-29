@@ -144,21 +144,19 @@ function App() {
             </p>
 
             <p className="small-text bold-text">
-              I'm currently interning as a Software Developer at METY
-              Technology, contributing to a production AI-powered tutoring
-              platform alongside a talented cross-functional team. At the same
-              time, I'm the sole engineer behind GymOS — a multi-tenant SaaS
-              platform for gym management that I'm designing and building from
-              the ground up. Every day I get to make real architectural
-              decisions, integrate cutting-edge APIs, and ship software that
-              solves real problems for real users.
+              At METY Technology, I've led a distributed team of five engineers
+              building an AI-powered tutoring platform that grew out of my ASU
+              capstone project. I'm also the sole engineer behind GymOS — a
+              multi-tenant SaaS platform for gym management that I'm designing
+              and building from the ground up. It hasn't launched yet, and I
+              love making the architectural decisions that will get it there!
             </p>
 
             <p className="small-text bold-text">
               I love diving deep into backend systems, API design, and AI
               integration. I enjoy translating complex requirements into clean,
               scalable solutions and taking full ownership of projects from
-              initial design all the way through production deployment. I'm
+              initial design all the way through deployment. I'm
               especially drawn to work at the intersection of AI and software
               engineering — and I couldn't be more excited about what I'm
               building right now.
@@ -262,15 +260,13 @@ function App() {
               programming and made the decision to return to school. I am
               thrilled to share that I graduated in May 2026 with my second
               Bachelor's degree in Software Engineering from ASU's Fulton
-              Schools of Engineering — Summa Cum Laude with a 4.0 GPA. Now I'm
-              diving headfirst into the most exciting work of my career. I'm
-              currently interning as a Software Developer at METY Technology,
-              contributing to a production AI-powered tutoring platform
-              alongside a talented cross-functional team. At the same time, I'm
-              the sole engineer behind GymOS — a multi-tenant SaaS platform for
-              gym management that I'm designing and building from the ground up
-              using Django, FastAPI, Next.js, PostgreSQL, Redis, and the
-              Anthropic Claude API. The best part? I'm just getting started."
+              Schools of Engineering — Summa Cum Laude with a 4.0 GPA. Since
+              then, I've led a distributed team of five engineers at METY
+              Technology, building an AI-powered tutoring platform that grew out
+              of my capstone. I'm also the sole engineer behind GymOS — a
+              multi-tenant SaaS platform for gym management that I'm building
+              from the ground up using Django, FastAPI, Next.js, PostgreSQL, and
+              Stripe. The best part? I'm just getting started!
             </p>
 
             <p className="small-text bold-text">
